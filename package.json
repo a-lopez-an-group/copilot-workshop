@@ -1,0 +1,15 @@
+{
+  "name": "copilot-workshop",
+  "private": true,
+  "workspaces": [
+    "exercise-2-testing",
+    "exercise-5-ui-testing",
+    "exercise-6-extend-feature-vue"
+  ],
+  "scripts": {
+    "test:exercise-2": "npm test --workspace exercise-2-testing",
+    "start:exercise-5": "npm run start --workspace exercise-5-ui-testing",
+    "test:exercise-5": "npm run test --workspace exercise-5-ui-testing",
+    "start:exercise-6": "npm run dev --workspace exercise-6-extend-feature-vue"
+  }
+}

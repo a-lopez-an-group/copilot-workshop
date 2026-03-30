@@ -1,0 +1,11 @@
+{
+  "name": "exercise-2-testing",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
